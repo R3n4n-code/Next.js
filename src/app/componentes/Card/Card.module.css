@@ -1,0 +1,31 @@
+.card {
+  width: 320px;
+  background: #fff;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+  transition: 0.3s ease;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+.card:hover {
+  background-color: #d0d3d6;
+  transform: translateY(-5px);
+}
+.imagem {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+.titulo {
+  font-size: 2rem;
+  color: #1f2937;
+  margin-bottom: .5rem;
+  text-align: center;
+}
+
+.descricao {
+  font-size: 1rem;
+  color: #4b5563;
+  margin-bottom: 1rem;
+}

@@ -1,0 +1,15 @@
+.titulo1 {
+   padding: 0 1rem;
+   margin-top: 1rem;
+   margin-bottom: 1rem;
+}
+
+.titulo2 {
+  color: rgb(163, 163, 189);
+  margin-bottom: 0.5rem;
+  padding: 0 0.5rem;
+}
+.p {
+  padding: 0 0.2rem;
+  text-indent: 7px
+}
