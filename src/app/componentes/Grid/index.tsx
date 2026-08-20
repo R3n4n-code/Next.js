@@ -1,5 +1,5 @@
-import { Destinos } from "@/Types/types"
-import Card from "../Card"
+import type { Destinos } from "@/Types/types"
+import Card from "@/app/componentes/Card"
 import styles from "./Grid.module.css"
 
 type Props = {

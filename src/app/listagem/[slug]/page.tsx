@@ -2,12 +2,13 @@ import{ Destinos } from "@/Types/types"
 import { viagens } from "@/app/Data"
 import { notFound } from "next/navigation"
 import styles from "./Detalhes.module.css"
+import Image from "next/image"
 type Props = {
    params: Promise<{ 
     slug: string
    }>
 }
-
+export const dynamic = 'force-static'
 
 export async function GerarSlug() {
     return [
@@ -35,10 +36,13 @@ export async function DetalheViagem({ params }: Props) {
     <article className={styles.viagem}>
       <h1 className={styles.titulo}>{viagem.titulo}</h1>
 
-      <img
+      <Image
         src={viagem.imagem}
         alt={viagem.titulo}
         className={styles.imagem}
+        width={2000}
+        height={1500}
+        loading="lazy"
       />
 
       <section className={styles.descricao}>

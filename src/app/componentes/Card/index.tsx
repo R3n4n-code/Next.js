@@ -1,10 +1,12 @@
-import { Destinos } from "@/Types/types"
+import type { Destinos } from "@/Types/types"
 import styles from "./Card.module.css"
 import Image from "next/image";
 import Link from "next/link";
 type Props = {
     destinos: Destinos
 }
+export const dynamic = 'force-static'
+
 
 const Card = ({ destinos }: Props) => {
     const { id, imagem, titulo } = destinos
@@ -16,6 +18,7 @@ const Card = ({ destinos }: Props) => {
                 alt={titulo}
                 width={400}
                 height={300}
+                loading="lazy"
             />
             <div>
                 <h3 className={styles.titulo}>{titulo}</h3>

@@ -1,5 +1,7 @@
-import Grid from "../componentes/Grid"
-import { viagens } from "../Data"
+import Grid from "@/app/componentes/Grid"
+import { viagens } from "@/app/Data"
+
+export const dynamic = 'force-static'
 
 const Listagem = () => {
     return (
