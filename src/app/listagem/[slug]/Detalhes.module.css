@@ -30,6 +30,7 @@
 
 .descricao {
   padding: 30px 40px;
+  text-align: justify;
 }
 
 .descricao h2 {
