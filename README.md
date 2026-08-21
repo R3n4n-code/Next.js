@@ -36,6 +36,40 @@ Durante o desenvolvimento deste projeto foram praticados diversos conceitos impo
 
 ---
 
+# ⚡ Melhorias de Performance e Otimização
+
+Este documento detalha as otimizações técnicas implementadas no projeto para garantir carregamento rápido, excelente pontuação no **PageSpeed Insights / Lighthouse** e melhor experiência de usuário (UX).
+
+
+---
+
+## 🛠️ O que foi feito:
+
+- **Imagens Leves:** Troca para o componente `<Image />` do Next.js. As fotos são convertidas automaticamente para formatos leves (WebP) e carregam apenas quando o usuário rola a página.
+
+- **Páginas Estáticas (`force-static`):** O site gera os arquivos HTML durante o build (com `generateStaticParams`), entregando páginas prontas e instantâneas via CDN na Vercel.
+
+- **Código Enxuto:** Uso de `import type` do TypeScript para não mandar código inútil ao navegador, reduzindo o tamanho do projeto final.
+
+- **Imports Limpos:** Organização dos arquivos usando o atalho `@/`, eliminando caminhos confusos (`../../`).
+
+---
+
+## 📊 Resultados:
+
+- 📉 **Economia de ~2.8 MB** no carregamento das imagens.
+- ⚡ **Abertura instantânea** das páginas sem travar a tela.
+- 🎯 **Pontuação alta** nas métricas oficiais do Google (PageSpeed).
+---
+
+## 📊 Principais Resultados
+
+- 📉 **Economia de Banda:** Redução drástica do peso total do carregamento (economia de ~2.8 MB em ativos de mídia).
+
+- ⚡ **Tempo de Resposta:** Entregas estáticas instantâneas com baixo tempo de resposta de servidor (TTFB).
+
+- 🎯 **Core Web Vitals:** Melhoria substancial nos indicadores de LCP (*Largest Contentful Paint*) e diminuição de blocos de renderização (*Render-blocking requests*).
+
 
 
 ## ▶️ Como executar o projeto
