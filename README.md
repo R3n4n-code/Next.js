@@ -60,17 +60,8 @@ Este documento detalha as otimizações técnicas implementadas no projeto para 
 - 📉 **Economia de ~2.8 MB** no carregamento das imagens.
 - ⚡ **Abertura instantânea** das páginas sem travar a tela.
 - 🎯 **Pontuação alta** nas métricas oficiais do Google (PageSpeed).
+
 ---
-
-## 📊 Principais Resultados
-
-- 📉 **Economia de Banda:** Redução drástica do peso total do carregamento (economia de ~2.8 MB em ativos de mídia).
-
-- ⚡ **Tempo de Resposta:** Entregas estáticas instantâneas com baixo tempo de resposta de servidor (TTFB).
-
-- 🎯 **Core Web Vitals:** Melhoria substancial nos indicadores de LCP (*Largest Contentful Paint*) e diminuição de blocos de renderização (*Render-blocking requests*).
-
-
 
 ## ▶️ Como executar o projeto
 
